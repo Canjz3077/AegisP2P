@@ -1,0 +1,9 @@
+[package]
+name = "Proyecto"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aes-gcm = "0.10.3"
+rand = "0.8.5"
+x25519-dalek = { version = "2.0.0", features = ["static_secrets"] }
